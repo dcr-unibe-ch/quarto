@@ -6,6 +6,8 @@ contributes:
     revealjs:
       logo: DCRLogo.jpg
       theme: unibe.scss
+      filters:
+        - logo-left.lua
       slide-number: c/t
       show-slide-number: all
       preview-links: true
