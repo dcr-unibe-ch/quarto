@@ -35,7 +35,8 @@ The SCTO logo is included with the extension. After installation,
 use `logo-left: _extensions/dcr-unibe-ch/ctupres/SCTO-logo.png`.
 Most image formats work such as PNG, JPEG, SVG, but not PDF, EPS or TIFF. 
 Whitespace around the image is cropped automatically. For very wide logos,
-there is an optional argument to increase the width e.g., `logo-left-width: 35vh`.
+there is an optional argument to increase the width e.g., `logo-left-width: 35vh`. 
+The logo cannot be taller than the DCR logo on the right of the page.
 
 ### Acknowledgements
 
